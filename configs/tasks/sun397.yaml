@@ -1,0 +1,3 @@
+datasets:
+  - path: data/processed/sun397
+    split: train

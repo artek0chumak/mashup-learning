@@ -1,0 +1,26 @@
+# LoRA fine-tuning config for Gemma-3 VLM on image classification tasks
+base_model: google/gemma-3-4b-it
+
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+
+num_epochs: 5
+batch_size: 4
+gradient_accumulation_steps: 4
+learning_rate: 1e-4
+lr_scheduler: cosine
+warmup_ratio: 0.1
+bf16: true
+
+save_total_limit: 10
+logging_steps: 1
+
+output_dir: ???
+dataset_path: ???
+# lora_model_dir:   # set by pipeline when training from merged init

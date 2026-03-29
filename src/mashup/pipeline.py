@@ -104,6 +104,8 @@ JOB_TYPE_TO_SCRIPT = {
     "cleanup": "scripts/cleanup.py",
     "summary": "scripts/summary.py",
     "analysis": "scripts/analysis_stage.py",
+    "train_vision": "scripts/train_vision.py",
+    "eval_vision": "scripts/eval_vision.py",
 }
 
 PIPELINE_KEYS = {"type", "num_gpus", "matrix", "subjobs", "cleanup_checkpoints"}

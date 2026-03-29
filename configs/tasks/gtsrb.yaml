@@ -1,0 +1,3 @@
+datasets:
+  - path: data/processed/gtsrb
+    split: train
